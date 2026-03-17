@@ -1,9 +1,9 @@
-import { ClientApp } from './client-app'
+import { ClientApp } from './client-app';
 
 export function generateStaticParams() {
-  return [{ slug: [''] }]
+  return [{ slug: [] }];
 }
 
 export default function Page() {
-  return <ClientApp />
+  return <ClientApp />;
 }

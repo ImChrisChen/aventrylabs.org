@@ -1,11 +1,15 @@
+'use client';
+
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useTranslations } from 'next-intl';
 import { Mail, ArrowRight, Copy, Check } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Contact = () => {
+  const t = useTranslations('contact');
   const sectionRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const emailRef = useRef<HTMLAnchorElement>(null);
@@ -73,11 +77,10 @@ const Contact = () => {
           className="max-w-3xl mx-auto text-center"
         >
           <h2 className="animate-item text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight mb-6">
-            让我们共创精彩
+            {t('title')}
           </h2>
           <p className="animate-item text-lg md:text-xl text-white/60 mb-12 leading-relaxed">
-            有项目想法？我们随时倾听。联系我们，让我们一起将您的愿景变为现实。
-            无论是产品开发还是技术咨询，我们都期待与您合作。
+            {t('description')}
           </p>
 
           {/* Email */}
@@ -100,7 +103,7 @@ const Contact = () => {
                   copyEmail();
                 }}
                 className="p-2 rounded-lg bg-white/5 text-white/40 transition-all duration-300 hover:bg-white/10 hover:text-white"
-                title="复制邮箱地址"
+                title={t('copyTooltip')}
               >
                 {copied ? (
                   <Check className="w-5 h-5 text-green-500" />
@@ -111,7 +114,7 @@ const Contact = () => {
             </a>
             {copied && (
               <p className="mt-3 text-sm text-green-500 animate-pulse">
-                邮箱地址已复制到剪贴板
+                {t('copySuccess')}
               </p>
             )}
           </div>
@@ -125,13 +128,13 @@ const Contact = () => {
               animation: 'pulse-scale 2s ease-in-out infinite',
             }}
           >
-            <span>联系我们</span>
+            <span>{t('cta')}</span>
             <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
           </a>
 
           {/* Additional info */}
           <p className="animate-item mt-12 text-sm text-white/40">
-            通常在24小时内回复
+            {t('replyTime')}
           </p>
         </div>
       </div>

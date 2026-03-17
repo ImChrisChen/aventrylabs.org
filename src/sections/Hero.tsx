@@ -1,8 +1,22 @@
-import { useEffect, useRef } from 'react';
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ArrowRight, Sparkles } from 'lucide-react';
+import { useTranslations } from 'next-intl';
+
+interface Particle {
+  id: number;
+  size: number;
+  left: number;
+  top: number;
+  delay: number;
+  duration: number;
+  opacity: number;
+}
 
 const Hero = () => {
+  const t = useTranslations('hero');
   const heroRef = useRef<HTMLDivElement>(null);
   const titleLine1Ref = useRef<HTMLSpanElement>(null);
   const titleLine2Ref = useRef<HTMLSpanElement>(null);
@@ -10,6 +24,7 @@ const Hero = () => {
   const subtitleRef = useRef<HTMLParagraphElement>(null);
   const ctaRef = useRef<HTMLDivElement>(null);
   const particlesRef = useRef<HTMLDivElement>(null);
+  const [particles, setParticles] = useState<Particle[]>([]);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -106,23 +121,26 @@ const Hero = () => {
     return () => ctx.revert();
   }, []);
 
+  // Generate random particles on client only to avoid hydration mismatch
+  useEffect(() => {
+    const generatedParticles = Array.from({ length: 20 }, (_, i) => ({
+      id: i,
+      size: Math.random() * 8 + 4,
+      left: Math.random() * 100,
+      top: Math.random() * 100,
+      delay: Math.random() * 15,
+      duration: Math.random() * 10 + 15,
+      opacity: Math.random() * 0.2 + 0.1,
+    }));
+    setParticles(generatedParticles);
+  }, []);
+
   const scrollToSection = (href: string) => {
     const element = document.querySelector(href);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
   };
-
-  // Generate random particles
-  const particles = Array.from({ length: 20 }, (_, i) => ({
-    id: i,
-    size: Math.random() * 8 + 4,
-    left: Math.random() * 100,
-    top: Math.random() * 100,
-    delay: Math.random() * 15,
-    duration: Math.random() * 10 + 15,
-    opacity: Math.random() * 0.2 + 0.1,
-  }));
 
   return (
     <section
@@ -168,21 +186,21 @@ const Hero = () => {
                 className="block text-white"
                 style={{ letterSpacing: '-0.02em' }}
               >
-                我们打造
+                {t('title.line1')}
               </span>
               <span
                 ref={titleLine2Ref}
                 className="block text-white animate-pulse-glow"
                 style={{ letterSpacing: '-0.02em' }}
               >
-                精致
+                {t('title.line2')}
               </span>
               <span
                 ref={titleLine3Ref}
                 className="block text-white"
                 style={{ letterSpacing: '-0.02em' }}
               >
-                SaaS产品
+                {t('title.line3')}
               </span>
             </h1>
 
@@ -191,8 +209,7 @@ const Hero = () => {
               ref={subtitleRef}
               className="text-lg md:text-xl text-white/70 max-w-2xl mb-12 leading-relaxed"
             >
-              将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。
-              我们专注于打造卓越的数字体验。
+              {t('subtitle')}
             </p>
 
             {/* CTA Buttons */}
@@ -201,7 +218,7 @@ const Hero = () => {
                 onClick={() => scrollToSection('#products')}
                 className="group btn-primary flex items-center gap-2"
               >
-                <span>探索我们的产品</span>
+                <span>{t('cta.explore')}</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </button>
               <button
@@ -209,7 +226,7 @@ const Hero = () => {
                 className="btn-secondary flex items-center gap-2"
               >
                 <Sparkles className="w-4 h-4" />
-                <span>了解我们的服务</span>
+                <span>{t('cta.services')}</span>
               </button>
             </div>
           </div>

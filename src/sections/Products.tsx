@@ -1,50 +1,45 @@
+'use client';
+
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useTranslations } from 'next-intl';
 import { ArrowUpRight, Globe, Network, PlayCircle, Clock } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-interface Product {
-  name: string;
-  description: string;
-  link: string;
-  icon: React.ReactNode;
-  color: string;
-  comingSoon: boolean;
-}
-
-const products: Product[] = [
-  {
-    name: 'Mandly',
-    description: 'AI驱动的语言学习，适应您的节奏和风格。让学习语言变得轻松有趣，随时随地提升您的语言能力。',
-    link: 'https://mandly.app',
-    icon: <Globe className="w-8 h-8" />,
-    color: '#10B981',
-    comingSoon: true,
-  },
-  {
-    name: 'Httpeep',
-    description: '适用于现代开发者的强大HTTP检查与调试工具。轻松分析API请求响应，提升开发效率。',
-    link: 'https://httpeep.com',
-    icon: <Network className="w-8 h-8" />,
-    color: '#0066CC',
-    comingSoon: false,
-  },
-  {
-    name: 'WebReplayer',
-    description: '无缝录制、回放和分析网页交互。捕捉用户行为，优化产品体验，让数据驱动决策。',
-    link: 'https://webreplayer.com',
-    icon: <PlayCircle className="w-8 h-8" />,
-    color: '#6B46C1',
-    comingSoon: true,
-  },
-];
-
 const Products = () => {
+  const t = useTranslations('products');
   const sectionRef = useRef<HTMLDivElement>(null);
   const titleRef = useRef<HTMLDivElement>(null);
   const cardsRef = useRef<HTMLDivElement>(null);
+
+  const products = [
+    {
+      name: t('mandly.name'),
+      description: t('mandly.description'),
+      link: 'https://mandly.app',
+      icon: <Globe className="w-8 h-8" />,
+      color: '#10B981',
+      comingSoon: true,
+    },
+    {
+      name: t('httpeep.name'),
+      description: t('httpeep.description'),
+      link: 'https://httpeep.com',
+      icon: <Network className="w-8 h-8" />,
+      color: '#0066CC',
+      comingSoon: false,
+    },
+    {
+      name: t('webreplayer.name'),
+      description: t('webreplayer.description'),
+      link: 'https://webreplayer.com',
+      icon: <PlayCircle className="w-8 h-8" />,
+      color: '#6B46C1',
+      comingSoon: true,
+    },
+  ];
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -113,10 +108,10 @@ const Products = () => {
         {/* Section Title */}
         <div ref={titleRef} className="mb-16 lg:mb-20">
           <span className="inline-block text-sm font-medium text-white/50 uppercase tracking-wider mb-4">
-            我们的产品
+            {t('sectionTitle')}
           </span>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight">
-            精心打造的解决方案
+            {t('sectionSubtitle')}
           </h2>
         </div>
 
@@ -142,7 +137,7 @@ const Products = () => {
                   <div className="absolute top-4 right-4 z-10">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-white/10 text-white/70">
                       <Clock className="w-3 h-3" />
-                      即将上线
+                      {t('comingSoon')}
                     </span>
                   </div>
 
@@ -168,7 +163,7 @@ const Products = () => {
 
                     {/* Coming Soon Text */}
                     <div className="flex items-center gap-2 text-sm font-medium text-white/30">
-                      <span>敬请期待</span>
+                      <span>{t('stayTuned')}</span>
                     </div>
                   </div>
                 </div>
@@ -220,7 +215,7 @@ const Products = () => {
                           className="transition-colors duration-300"
                           style={{ color: product.color }}
                         >
-                          访问 {product.name}
+                          {t('visit', { name: product.name })}
                         </span>
                         <ArrowUpRight
                           className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"

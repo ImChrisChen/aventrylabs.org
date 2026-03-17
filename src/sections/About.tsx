@@ -1,22 +1,26 @@
+'use client';
+
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useTranslations } from 'next-intl';
 import { Target, Zap, Users, Award } from 'lucide-react';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const stats = [
-  { icon: <Zap className="w-5 h-5" />, value: '10+', label: '年行业经验' },
-  { icon: <Users className="w-5 h-5" />, value: '50+', label: '成功项目' },
-  { icon: <Award className="w-5 h-5" />, value: '3', label: '核心产品' },
-  { icon: <Target className="w-5 h-5" />, value: '100%', label: '客户满意度' },
-];
-
 const About = () => {
+  const t = useTranslations('about');
   const sectionRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const statsRef = useRef<HTMLDivElement>(null);
   const decorRef = useRef<HTMLDivElement>(null);
+
+  const stats = [
+    { icon: <Zap className="w-5 h-5" />, value: t('stats.experience.value'), label: t('stats.experience.label') },
+    { icon: <Users className="w-5 h-5" />, value: t('stats.projects.value'), label: t('stats.projects.label') },
+    { icon: <Award className="w-5 h-5" />, value: t('stats.products.value'), label: t('stats.products.label') },
+    { icon: <Target className="w-5 h-5" />, value: t('stats.satisfaction.value'), label: t('stats.satisfaction.label') },
+  ];
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -112,23 +116,17 @@ const About = () => {
           {/* Content */}
           <div ref={contentRef}>
             <span className="animate-item inline-block text-sm font-medium text-white/50 uppercase tracking-wider mb-4">
-              关于我们
+              {t('sectionTitle')}
             </span>
             <h2 className="animate-item text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight mb-8">
-              热衷于打造
+              {t('title')}
               <br />
-              <span className="text-gradient">卓越产品</span>
+              <span className="text-gradient">{t('highlight')}</span>
             </h2>
             <div className="animate-item space-y-4 text-white/70 leading-relaxed mb-8">
-              <p>
-                在Aventry Labs，我们相信伟大的软件是艺术与科学的结合。我们的开发者和设计师团队孜孜不倦地工作，创造出不仅功能完美，而且使用愉悦的产品。
-              </p>
-              <p>
-                从Mandly的语言学习创新，到Httpeep的开发工具，再到WebReplayer的用户体验分析，我们始终致力于解决真实世界的问题，让技术为人类服务。
-              </p>
-              <p>
-                我们的使命是通过精心设计的软件产品，帮助个人和企业实现他们的目标，让复杂的任务变得简单，让枯燥的过程变得有趣。
-              </p>
+              <p>{t('description1')}</p>
+              <p>{t('description2')}</p>
+              <p>{t('description3')}</p>
             </div>
             <a
               href="#contact"
@@ -139,7 +137,7 @@ const About = () => {
               className="animate-item inline-flex items-center gap-2 px-8 py-4 bg-white text-black rounded-full font-medium transition-all duration-300 hover:bg-white/90 hover:scale-105"
               style={{ transitionTimingFunction: 'var(--ease-spring)' }}
             >
-              了解更多关于我们
+              {t('cta')}
             </a>
           </div>
 

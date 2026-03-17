@@ -1,8 +1,14 @@
+'use client';
+
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import { useTranslations, useLocale } from 'next-intl';
 import Logo from '../components/Logo';
+import LanguageSwitcher from '../components/LanguageSwitcher';
 
 const Navigation = () => {
+  const t = useTranslations('nav');
+  const locale = useLocale();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -16,10 +22,10 @@ const Navigation = () => {
   }, []);
 
   const navLinks = [
-    { name: '首页', href: '#hero' },
-    { name: '产品', href: '#products' },
-    { name: '服务', href: '#services' },
-    { name: '关于', href: '#about' },
+    { name: t('home'), href: '#hero' },
+    { name: t('products'), href: '#products' },
+    { name: t('services'), href: '#services' },
+    { name: t('about'), href: '#about' },
   ];
 
   const scrollToSection = (href: string) => {
@@ -82,16 +88,19 @@ const Navigation = () => {
           ))}
         </div>
 
-        {/* CTA Button */}
-        <a
-          href="mailto:info@aventrylabs.org"
-          className="hidden md:block px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white/10 text-white border border-white/20 hover:bg-white/20 backdrop-blur-sm"
-          style={{
-            transitionTimingFunction: 'var(--ease-spring)',
-          }}
-        >
-          联系我们
-        </a>
+        {/* CTA Button & Language Switcher */}
+        <div className="hidden md:flex items-center gap-6">
+          <LanguageSwitcher />
+          <a
+            href="mailto:info@aventrylabs.org"
+            className="px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white/10 text-white border border-white/20 hover:bg-white/20 backdrop-blur-sm"
+            style={{
+              transitionTimingFunction: 'var(--ease-spring)',
+            }}
+          >
+            {t('contact')}
+          </a>
+        </div>
 
         {/* Mobile Menu Button */}
         <button
@@ -109,7 +118,7 @@ const Navigation = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-xl shadow-lg transition-all duration-500 overflow-hidden ${
+        className={`md:hidden absolute top-full left-0 right-0 bg-black/95 backdrop-blur-xl shadow-lg transition-all duration-500 overflow-hidden ${
           isMobileMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
         }`}
         style={{ transitionTimingFunction: 'var(--ease-expo-out)' }}
@@ -123,7 +132,7 @@ const Navigation = () => {
                 e.preventDefault();
                 scrollToSection(link.href);
               }}
-              className="text-black text-lg font-medium py-2"
+              className="text-white text-lg font-medium py-2"
             >
               {link.name}
             </a>
@@ -134,10 +143,13 @@ const Navigation = () => {
               e.preventDefault();
               scrollToSection('#contact');
             }}
-            className="bg-black text-white px-6 py-3 rounded-full text-center font-medium mt-2"
+            className="bg-white text-black px-6 py-3 rounded-full text-center font-medium mt-2"
           >
-            联系我们
+            {t('contact')}
           </a>
+          <div className="pt-2 border-t border-white/10">
+            <LanguageSwitcher />
+          </div>
         </div>
       </div>
     </nav>

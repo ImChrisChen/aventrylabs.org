@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "title": "Aventry Labs - Building Exquisite SaaS Products",
+    "description": "Transform ideas into elegant, high-performance solutions that help businesses thrive. We focus on creating exceptional digital experiences.",
+    "keywords": "SaaS, Software Development, Web Applications, Mobile Apps, UI/UX Design, Tech Consulting, DevOps"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "title": {
+      "line1": "We Build",
+      "line2": "Exquisite",
+      "line3": "SaaS Products"
+    },
+    "subtitle": "Transform ideas into elegant, high-performance solutions that help businesses thrive. We focus on creating exceptional digital experiences.",
+    "cta": {
+      "explore": "Explore Our Products",
+      "services": "Discover Our Services"
+    }
+  },
+  "products": {
+    "sectionTitle": "Our Products",
+    "sectionSubtitle": "Carefully Crafted Solutions",
+    "mandly": {
+      "name": "Mandly",
+      "description": "AI-powered language learning that adapts to your pace and style. Make language learning easy and fun, improving your skills anytime, anywhere."
+    },
+    "httpeep": {
+      "name": "Httpeep",
+      "description": "Powerful HTTP inspection and debugging tool for modern developers. Easily analyze API requests and responses to boost development efficiency."
+    },
+    "webreplayer": {
+      "name": "WebReplayer",
+      "description": "Seamlessly record, replay, and analyze web interactions. Capture user behavior, optimize product experience, and make data-driven decisions."
+    },
+    "comingSoon": "Coming Soon",
+    "visit": "Visit {name}",
+    "stayTuned": "Stay Tuned"
+  },
+  "services": {
+    "sectionTitle": "Our Services",
+    "sectionSubtitle": "How We Can Help",
+    "sectionDescription": "From product design to technical implementation, we provide comprehensive software development services to help turn your ideas into reality.",
+    "saas": {
+      "title": "SaaS Development",
+      "description": "From concept to launch, we build scalable, multi-tenant SaaS applications that help businesses grow. Using the latest tech stack to ensure high performance and reliability."
+    },
+    "webapp": {
+      "title": "Web App Development",
+      "description": "Responsive, high-performance web applications that deliver excellent experiences on any device. Using modern frameworks like React and Vue to create smooth user interfaces."
+    },
+    "mobile": {
+      "title": "Mobile App Development",
+      "description": "Native and cross-platform mobile applications that keep users connected and engaged anytime, anywhere. Covering both iOS and Android with one codebase for multiple platforms."
+    },
+    "uiux": {
+      "title": "UI/UX Design",
+      "description": "User-centered design that perfectly blends usability with visual excellence. From wireframes to high-fidelity prototypes, creating stunning user experiences."
+    },
+    "consulting": {
+      "title": "Tech Consulting",
+      "description": "Strategic guidance to help you make the right technology decisions and drive your business forward. Architecture design, tech selection, performance optimization - comprehensive professional support."
+    },
+    "devops": {
+      "title": "DevOps & Cloud",
+      "description": "Streamline deployment, infrastructure management, and cloud optimization to improve efficiency. CI/CD pipelines, containerization, cloud-native architecture for more efficient DevOps."
+    }
+  },
+  "about": {
+    "sectionTitle": "About Us",
+    "title": "Passionate About Building",
+    "highlight": "Excellent Products",
+    "description1": "At Aventry Labs, we believe great software is the combination of art and science. Our team of developers and designers work tirelessly to create products that are not only functionally perfect but also a joy to use.",
+    "description2": "From Mandly's language learning innovations to Httpeep's developer tools and WebReplayer's user experience analysis, we're always committed to solving real-world problems and making technology serve humanity.",
+    "description3": "Our mission is to help individuals and businesses achieve their goals through carefully designed software products, making complex tasks simple and boring processes enjoyable.",
+    "cta": "Learn More About Us",
+    "stats": {
+      "experience": { "value": "10+", "label": "Years Experience" },
+      "projects": { "value": "50+", "label": "Projects Done" },
+      "products": { "value": "3", "label": "Core Products" },
+      "satisfaction": { "value": "100%", "label": "Client Satisfaction" }
+    }
+  },
+  "contact": {
+    "title": "Let's Create Something Amazing",
+    "description": "Have a project idea? We're all ears. Contact us and let's turn your vision into reality. Whether it's product development or technical consulting, we look forward to working with you.",
+    "cta": "Contact Us",
+    "copySuccess": "Email copied to clipboard",
+    "replyTime": "Usually reply within 24 hours",
+    "copyTooltip": "Copy email address"
+  },
+  "footer": {
+    "description": "Building exquisite SaaS products, transforming ideas into elegant, high-performance solutions that help businesses thrive.",
+    "quickLinks": "Quick Links",
+    "ourProducts": "Our Products",
+    "copyright": "© {year} Aventry Labs LLC. All rights reserved.",
+    "tagline": "Built with passion for excellence"
+  }
+}

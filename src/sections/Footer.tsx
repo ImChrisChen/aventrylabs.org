@@ -1,12 +1,18 @@
+'use client';
+
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useTranslations } from 'next-intl';
 import { Mail, ExternalLink } from 'lucide-react';
 import Logo from '../components/Logo';
 
 gsap.registerPlugin(ScrollTrigger);
 
 const Footer = () => {
+  const t = useTranslations('footer');
+  const tNav = useTranslations('nav');
+  const tProducts = useTranslations('products');
   const footerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -35,10 +41,10 @@ const Footer = () => {
   }, []);
 
   const quickLinks = [
-    { name: '首页', href: '#hero' },
-    { name: '产品', href: '#products' },
-    { name: '服务', href: '#services' },
-    { name: '关于', href: '#about' },
+    { name: tNav('home'), href: '#hero' },
+    { name: tNav('products'), href: '#products' },
+    { name: tNav('services'), href: '#services' },
+    { name: tNav('about'), href: '#about' },
   ];
 
   const products = [
@@ -77,7 +83,7 @@ const Footer = () => {
               <Logo className="h-10 w-auto" color="#FFFFFF" />
             </a>
             <p className="animate-item text-white/50 leading-relaxed max-w-md mb-6">
-              打造精致SaaS产品，将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。
+              {t('description')}
             </p>
             <a
               href="mailto:info@aventrylabs.org"
@@ -91,7 +97,7 @@ const Footer = () => {
           {/* Quick Links */}
           <div>
             <h4 className="animate-item text-sm font-semibold text-white uppercase tracking-wider mb-6">
-              快速链接
+              {t('quickLinks')}
             </h4>
             <ul className="space-y-3">
               {quickLinks.map((link) => (
@@ -114,7 +120,7 @@ const Footer = () => {
           {/* Products */}
           <div>
             <h4 className="animate-item text-sm font-semibold text-white uppercase tracking-wider mb-6">
-              我们的产品
+              {t('ourProducts')}
             </h4>
             <ul className="space-y-3">
               {products.map((product) => (
@@ -123,7 +129,7 @@ const Footer = () => {
                     <span className="animate-item inline-flex items-center gap-2 text-white/30">
                       <span>{product.name}</span>
                       <span className="text-xs px-2 py-0.5 rounded-full bg-white/10 text-white/50">
-                        即将上线
+                        {tProducts('comingSoon')}
                       </span>
                     </span>
                   ) : (
@@ -147,11 +153,11 @@ const Footer = () => {
         <div className="pt-8 border-t border-white/5">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="animate-item text-sm text-white/40">
-              © {new Date().getFullYear()} Aventry Labs LLC. 保留所有权利。
+              {t('copyright', { year: new Date().getFullYear() })}
             </p>
             <div className="animate-item flex items-center gap-6">
               <span className="text-sm text-white/40">
-                用热情打造卓越产品
+                {t('tagline')}
               </span>
             </div>
           </div>

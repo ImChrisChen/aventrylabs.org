@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "title": "Aventry Labs - 打造精致SaaS产品",
+    "description": "将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。我们专注于打造卓越的数字体验。",
+    "keywords": "SaaS, 软件开发, 网页应用, 移动应用, UI/UX设计, 技术咨询, DevOps"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品",
+    "services": "服务",
+    "about": "关于",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": {
+      "line1": "我们打造",
+      "line2": "精致",
+      "line3": "SaaS产品"
+    },
+    "subtitle": "将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。我们专注于打造卓越的数字体验。",
+    "cta": {
+      "explore": "探索我们的产品",
+      "services": "了解我们的服务"
+    }
+  },
+  "products": {
+    "sectionTitle": "我们的产品",
+    "sectionSubtitle": "精心打造的解决方案",
+    "mandly": {
+      "name": "Mandly",
+      "description": "AI驱动的语言学习，适应您的节奏和风格。让学习语言变得轻松有趣，随时随地提升您的语言能力。"
+    },
+    "httpeep": {
+      "name": "Httpeep",
+      "description": "适用于现代开发者的强大HTTP检查与调试工具。轻松分析API请求响应，提升开发效率。"
+    },
+    "webreplayer": {
+      "name": "WebReplayer",
+      "description": "无缝录制、回放和分析网页交互。捕捉用户行为，优化产品体验，让数据驱动决策。"
+    },
+    "comingSoon": "即将上线",
+    "visit": "访问 {name}",
+    "stayTuned": "敬请期待"
+  },
+  "services": {
+    "sectionTitle": "我们的服务",
+    "sectionSubtitle": "我们提供的助力",
+    "sectionDescription": "从产品设计到技术实现，我们提供全方位的软件开发服务，帮助您将创意转化为现实。",
+    "saas": {
+      "title": "SaaS开发",
+      "description": "从概念到上线，我们打造可扩展、多租户的SaaS应用，助力企业成长。采用最新技术栈，确保产品的高性能和可靠性。"
+    },
+    "webapp": {
+      "title": "网页应用开发",
+      "description": "响应式、高性能的网页应用，在任何设备上都能提供卓越体验。使用React、Vue等现代框架，打造流畅的用户界面。"
+    },
+    "mobile": {
+      "title": "移动应用开发",
+      "description": "原生和跨平台移动应用，让用户随时随地保持连接和参与。iOS和Android双平台覆盖，一次开发多端运行。"
+    },
+    "uiux": {
+      "title": "UI/UX设计",
+      "description": "以用户为中心的设计，将可用性与视觉卓越完美融合。从线框图到高保真原型，打造令人惊艳的用户体验。"
+    },
+    "consulting": {
+      "title": "技术咨询",
+      "description": "战略指导，帮助您做出正确的技术决策，推动业务前进。架构设计、技术选型、性能优化，全方位专业支持。"
+    },
+    "devops": {
+      "title": "DevOps与云",
+      "description": "简化部署、基础设施管理和云优化，提升效率。CI/CD流水线、容器化、云原生架构，让开发运维更高效。"
+    }
+  },
+  "about": {
+    "sectionTitle": "关于我们",
+    "title": "热衷于打造",
+    "highlight": "卓越产品",
+    "description1": "在Aventry Labs，我们相信伟大的软件是艺术与科学的结合。我们的开发者和设计师团队孜孜不倦地工作，创造出不仅功能完美，而且使用愉悦的产品。",
+    "description2": "从Mandly的语言学习创新，到Httpeep的开发工具，再到WebReplayer的用户体验分析，我们始终致力于解决真实世界的问题，让技术为人类服务。",
+    "description3": "我们的使命是通过精心设计的软件产品，帮助个人和企业实现他们的目标，让复杂的任务变得简单，让枯燥的过程变得有趣。",
+    "cta": "了解更多关于我们",
+    "stats": {
+      "experience": { "value": "10+", "label": "年行业经验" },
+      "projects": { "value": "50+", "label": "成功项目" },
+      "products": { "value": "3", "label": "核心产品" },
+      "satisfaction": { "value": "100%", "label": "客户满意度" }
+    }
+  },
+  "contact": {
+    "title": "让我们共创精彩",
+    "description": "有项目想法？我们随时倾听。联系我们，让我们一起将您的愿景变为现实。无论是产品开发还是技术咨询，我们都期待与您合作。",
+    "cta": "联系我们",
+    "copySuccess": "邮箱地址已复制到剪贴板",
+    "replyTime": "通常在24小时内回复",
+    "copyTooltip": "复制邮箱地址"
+  },
+  "footer": {
+    "description": "打造精致SaaS产品，将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。",
+    "quickLinks": "快速链接",
+    "ourProducts": "我们的产品",
+    "copyright": "© {year} Aventry Labs LLC. 保留所有权利。",
+    "tagline": "用热情打造卓越产品"
+  }
+}
