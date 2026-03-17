@@ -1,3 +1,12 @@
 node_modules/
 
+# Next.js
+.next/
+out/
+
+# Production builds
 dist/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

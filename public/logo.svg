@@ -1,0 +1,34 @@
+<svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer hexagon -->
+  <path
+    d="M20 4L33.856 12V28L20 36L6.144 28V12L20 4Z"
+    stroke="currentColor"
+    stroke-width="2"
+    fill="none"
+    opacity="0.9"
+  />
+  <!-- Inner 'A' structure -->
+  <path
+    d="M20 10L28 24H12L20 10Z"
+    fill="currentColor"
+    opacity="0.8"
+  />
+  <!-- Tech dot -->
+  <circle
+    cx="20"
+    cy="28"
+    r="3"
+    fill="currentColor"
+    opacity="0.6"
+  />
+  <!-- Connection lines -->
+  <line
+    x1="20"
+    y1="10"
+    x2="20"
+    y2="25"
+    stroke="currentColor"
+    stroke-width="1.5"
+    opacity="0.5"
+  />
+</svg>

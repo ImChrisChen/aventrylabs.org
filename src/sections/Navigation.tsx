@@ -34,7 +34,7 @@ const Navigation = () => {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? 'bg-white/90 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.1)]'
+          ? 'bg-black/70 backdrop-blur-xl border-b border-white/10'
           : 'bg-transparent'
       }`}
       style={{
@@ -58,7 +58,7 @@ const Navigation = () => {
         >
           <Logo 
             className="h-8 w-auto" 
-            color={isScrolled ? '#000000' : '#FFFFFF'} 
+            color="#FFFFFF" 
           />
         </a>
 
@@ -72,9 +72,7 @@ const Navigation = () => {
                 e.preventDefault();
                 scrollToSection(link.href);
               }}
-              className={`relative text-sm font-medium transition-colors duration-300 link-underline ${
-                isScrolled ? 'text-black' : 'text-white'
-              }`}
+              className="relative text-sm font-medium transition-colors duration-300 link-underline text-white/90 hover:text-white"
               style={{
                 animationDelay: `${index * 100}ms`,
               }}
@@ -87,11 +85,7 @@ const Navigation = () => {
         {/* CTA Button */}
         <a
           href="mailto:info@aventrylabs.org"
-          className={`hidden md:block px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 ${
-            isScrolled
-              ? 'bg-black text-white hover:bg-black/80'
-              : 'bg-white text-black hover:bg-white/90'
-          }`}
+          className="hidden md:block px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white/10 text-white border border-white/20 hover:bg-white/20 backdrop-blur-sm"
           style={{
             transitionTimingFunction: 'var(--ease-spring)',
           }}
@@ -106,9 +100,9 @@ const Navigation = () => {
           aria-label="Toggle menu"
         >
           {isMobileMenuOpen ? (
-            <X className={`w-6 h-6 ${isScrolled ? 'text-black' : 'text-white'}`} />
+            <X className="w-6 h-6 text-white" />
           ) : (
-            <Menu className={`w-6 h-6 ${isScrolled ? 'text-black' : 'text-white'}`} />
+            <Menu className="w-6 h-6 text-white" />
           )}
         </button>
       </div>
