@@ -46,10 +46,9 @@ const Hero = () => {
         { y: 0, scale: 1, opacity: 1, duration: 0.5, stagger: 0.1, delay: 1.1, ease: 'back.out(1.7)' }
       );
 
-      // Parallax scroll effect - subtle movement, don't fully disappear
+      // Parallax scroll effect - subtle movement
       gsap.to(titleLine1Ref.current, {
         y: -40,
-        opacity: 0.3,
         ease: 'none',
         scrollTrigger: {
           trigger: heroRef.current,
@@ -61,7 +60,6 @@ const Hero = () => {
 
       gsap.to(titleLine2Ref.current, {
         y: -50,
-        opacity: 0.3,
         ease: 'none',
         scrollTrigger: {
           trigger: heroRef.current,
@@ -73,7 +71,6 @@ const Hero = () => {
 
       gsap.to(titleLine3Ref.current, {
         y: -60,
-        opacity: 0.3,
         ease: 'none',
         scrollTrigger: {
           trigger: heroRef.current,
@@ -85,7 +82,6 @@ const Hero = () => {
 
       gsap.to(subtitleRef.current, {
         y: -80,
-        opacity: 0.2,
         ease: 'none',
         scrollTrigger: {
           trigger: heroRef.current,
@@ -97,7 +93,6 @@ const Hero = () => {
 
       gsap.to(ctaRef.current, {
         y: -30,
-        opacity: 0.2,
         ease: 'none',
         scrollTrigger: {
           trigger: heroRef.current,

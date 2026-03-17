@@ -166,7 +166,7 @@ const Services = () => {
               key={service.title}
               className="service-card group relative"
               style={{
-                marginTop: index % 3 === 1 ? '30px' : '0',
+                // marginTop: index % 3 === 1 ? '30px' : '0',
                 animationDelay: `${index * 100}ms`,
               }}
             >
