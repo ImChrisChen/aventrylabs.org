@@ -13,7 +13,7 @@ type Locale = keyof typeof messages;
 function I18nProviderInner({ children }: { children: React.ReactNode }) {
   const searchParams = useSearchParams();
   const lang = searchParams.get('lang');
-  const locale: Locale = lang === 'zh' ? 'zh' : 'en';
+  const locale: Locale = lang === 'en' ? 'en' : 'zh';
 
   return (
     <NextIntlClientProvider locale={locale} messages={messages[locale]}>

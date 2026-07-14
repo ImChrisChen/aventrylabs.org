@@ -8,7 +8,7 @@ interface LogoProps {
 const Logo: React.FC<LogoProps> = ({ className = '', color = 'currentColor' }) => {
   return (
     <svg
-      viewBox="0 0 200 40"
+      viewBox="0 0 210 40"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
@@ -59,10 +59,10 @@ const Logo: React.FC<LogoProps> = ({ className = '', color = 'currentColor' }) =
         fontWeight="600"
         letterSpacing="-0.02em"
       >
-        Aventry
+        ChatMax
       </text>
       <text
-        x="118"
+        x="140"
         y="28"
         fill={color}
         fontFamily="Inter, system-ui, sans-serif"
@@ -71,7 +71,7 @@ const Logo: React.FC<LogoProps> = ({ className = '', color = 'currentColor' }) =
         letterSpacing="-0.02em"
         opacity="0.7"
       >
-        Labs
+        Tech
       </text>
     </svg>
   );

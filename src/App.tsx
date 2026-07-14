@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navigation from './sections/Navigation';
 import Hero from './sections/Hero';
-import Products from './sections/Products';
 import Services from './sections/Services';
 import About from './sections/About';
 import Contact from './sections/Contact';
@@ -38,9 +37,6 @@ function App() {
       <main>
         {/* Hero Section */}
         <Hero />
-
-        {/* Products Section */}
-        <Products />
 
         {/* Services Section */}
         <Services />

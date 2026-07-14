@@ -49,7 +49,7 @@ const Contact = () => {
   }, []);
 
   const copyEmail = () => {
-    navigator.clipboard.writeText('info@aventrylabs.org');
+    navigator.clipboard.writeText('chenjian@chatmax.ntesmail.com');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -87,7 +87,7 @@ const Contact = () => {
           <div className="animate-item mb-12">
             <a
               ref={emailRef}
-              href="mailto:info@aventrylabs.org"
+              href="mailto:chenjian@chatmax.ntesmail.com"
               className="group inline-flex items-center gap-4 px-8 py-5 rounded-2xl border border-white/10 bg-white/[0.02] backdrop-blur-sm transition-all duration-500 hover:bg-white/[0.05] hover:border-white/20"
               style={{
                 transitionTimingFunction: 'var(--ease-expo-out)',
@@ -95,7 +95,7 @@ const Contact = () => {
             >
               <Mail className="w-6 h-6 text-[#0066CC]" />
               <span className="text-xl md:text-2xl font-medium text-white">
-                info@aventrylabs.org
+                chenjian@chatmax.ntesmail.com
               </span>
               <button
                 onClick={(e) => {
@@ -121,7 +121,7 @@ const Contact = () => {
 
           {/* CTA Button */}
           <a
-            href="mailto:info@aventrylabs.org"
+            href="mailto:chenjian@chatmax.ntesmail.com"
             className="animate-item inline-flex items-center gap-3 px-10 py-5 bg-white text-black rounded-full font-medium text-lg transition-all duration-300 hover:bg-white/90 hover:scale-105 group"
             style={{
               transitionTimingFunction: 'var(--ease-spring)',

@@ -14,7 +14,7 @@ export default function LanguageSwitcher() {
 
   const switchLocale = (newLocale: string) => {
     const params = new URLSearchParams();
-    if (newLocale !== 'en') {
+    if (newLocale !== 'zh') {
       params.set('lang', newLocale);
     }
     const query = params.toString();

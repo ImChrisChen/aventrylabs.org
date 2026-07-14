@@ -1,12 +1,11 @@
 {
   "metadata": {
-    "title": "Aventry Labs - 打造精致SaaS产品",
-    "description": "将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。我们专注于打造卓越的数字体验。",
-    "keywords": "SaaS, 软件开发, 网页应用, 移动应用, UI/UX设计, 技术咨询, DevOps"
+    "title": "广州查脉科技有限公司 | ChatMax Tech",
+    "description": "广州查脉科技有限公司（ChatMax Tech）—— 打造精致的 AI 与 SaaS 产品，将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。",
+    "keywords": "查脉科技, ChatMax Tech, AI, SaaS, 软件开发, 网页应用, 移动应用, UI/UX设计, 技术咨询, DevOps"
   },
   "nav": {
     "home": "首页",
-    "products": "产品",
     "services": "服务",
     "about": "关于",
     "contact": "联系我们"
@@ -19,28 +18,9 @@
     },
     "subtitle": "将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。我们专注于打造卓越的数字体验。",
     "cta": {
-      "explore": "探索我们的产品",
-      "services": "了解我们的服务"
+      "explore": "了解我们的服务",
+      "services": "联系我们"
     }
-  },
-  "products": {
-    "sectionTitle": "我们的产品",
-    "sectionSubtitle": "精心打造的解决方案",
-    "mandly": {
-      "name": "Mandly",
-      "description": "AI驱动的语言学习，适应您的节奏和风格。让学习语言变得轻松有趣，随时随地提升您的语言能力。"
-    },
-    "httpeep": {
-      "name": "Httpeep",
-      "description": "适用于现代开发者的强大HTTP检查与调试工具。轻松分析API请求响应，提升开发效率。"
-    },
-    "webreplayer": {
-      "name": "WebReplayer",
-      "description": "无缝录制、回放和分析网页交互。捕捉用户行为，优化产品体验，让数据驱动决策。"
-    },
-    "comingSoon": "即将上线",
-    "visit": "访问 {name}",
-    "stayTuned": "敬请期待"
   },
   "services": {
     "sectionTitle": "我们的服务",
@@ -75,14 +55,14 @@
     "sectionTitle": "关于我们",
     "title": "热衷于打造",
     "highlight": "卓越产品",
-    "description1": "在Aventry Labs，我们相信伟大的软件是艺术与科学的结合。我们的开发者和设计师团队孜孜不倦地工作，创造出不仅功能完美，而且使用愉悦的产品。",
-    "description2": "从Mandly的语言学习创新，到Httpeep的开发工具，再到WebReplayer的用户体验分析，我们始终致力于解决真实世界的问题，让技术为人类服务。",
+    "description1": "在查脉科技（ChatMax Tech），我们相信伟大的软件是艺术与科学的结合。我们的开发者和设计师团队孜孜不倦地工作，创造出不仅功能完善、更令人愉悦的产品。",
+    "description2": "我们专注于 AI 与 SaaS 领域，将前沿技术与精致的产品设计相融合，帮助企业以更智能的方式解决真实世界的问题。",
     "description3": "我们的使命是通过精心设计的软件产品，帮助个人和企业实现他们的目标，让复杂的任务变得简单，让枯燥的过程变得有趣。",
     "cta": "了解更多关于我们",
     "stats": {
       "experience": { "value": "10+", "label": "年行业经验" },
       "projects": { "value": "50+", "label": "成功项目" },
-      "products": { "value": "3", "label": "核心产品" },
+      "products": { "value": "20+", "label": "服务客户" },
       "satisfaction": { "value": "100%", "label": "客户满意度" }
     }
   },
@@ -95,10 +75,9 @@
     "copyTooltip": "复制邮箱地址"
   },
   "footer": {
-    "description": "打造精致SaaS产品，将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。",
+    "description": "打造精致的 AI 与 SaaS 产品，将创意转化为优雅、高性能的解决方案，助力企业蓬勃发展。",
     "quickLinks": "快速链接",
-    "ourProducts": "我们的产品",
-    "copyright": "© {year} Aventry Labs LLC. 保留所有权利。",
+    "copyright": "© {year} 广州查脉科技有限公司 保留所有权利。",
     "tagline": "用热情打造卓越产品"
   }
 }

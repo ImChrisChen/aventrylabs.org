@@ -3,33 +3,33 @@ import { ReactNode } from 'react';
 import { I18nProvider } from '../components/I18nProvider';
 
 export const metadata: Metadata = {
-  title: 'Aventry Labs',
-  description: 'Aventry Labs - AI-Powered Software Solutions',
-  authors: [{ name: 'Aventry Labs' }],
-  creator: 'Aventry Labs',
-  publisher: 'Aventry Labs LLC',
-  metadataBase: new URL('https://aventrylabs.org'),
+  title: '广州查脉科技有限公司 | ChatMax Tech',
+  description: '广州查脉科技有限公司（ChatMax Tech）—— 打造精致的 AI 与 SaaS 产品，将创意转化为优雅、高性能的解决方案。',
+  authors: [{ name: 'ChatMax Tech' }],
+  creator: 'ChatMax Tech',
+  publisher: '广州查脉科技有限公司',
+  metadataBase: new URL('https://chatmax.tech'),
   openGraph: {
     type: 'website',
-    url: 'https://aventrylabs.org',
-    siteName: 'Aventry Labs',
-    title: 'Aventry Labs',
-    description: 'Aventry Labs - AI-Powered Software Solutions',
+    url: 'https://chatmax.tech',
+    siteName: 'ChatMax Tech',
+    title: '广州查脉科技有限公司 | ChatMax Tech',
+    description: '广州查脉科技有限公司（ChatMax Tech）—— 打造精致的 AI 与 SaaS 产品，将创意转化为优雅、高性能的解决方案。',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Aventry Labs',
+        alt: 'ChatMax Tech',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@aventrylabs',
-    creator: '@aventrylabs',
-    title: 'Aventry Labs',
-    description: 'Aventry Labs - AI-Powered Software Solutions',
+    site: '@chatmaxtech',
+    creator: '@chatmaxtech',
+    title: '广州查脉科技有限公司 | ChatMax Tech',
+    description: '广州查脉科技有限公司（ChatMax Tech）—— 打造精致的 AI 与 SaaS 产品，将创意转化为优雅、高性能的解决方案。',
     images: ['/og-image.png'],
   },
   robots: {
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html suppressHydrationWarning>
+    <html lang="zh-CN" suppressHydrationWarning>
       <head>
         <link rel="icon" type="image/svg+xml" href="/logo.svg" />
         <link rel="apple-touch-icon" href="/logo.svg" />

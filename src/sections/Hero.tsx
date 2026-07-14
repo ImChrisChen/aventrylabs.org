@@ -215,14 +215,14 @@ const Hero = () => {
             {/* CTA Buttons */}
             <div ref={ctaRef} className="flex flex-wrap gap-4">
               <button
-                onClick={() => scrollToSection('#products')}
+                onClick={() => scrollToSection('#services')}
                 className="group btn-primary flex items-center gap-2"
               >
                 <span>{t('cta.explore')}</span>
                 <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
               </button>
               <button
-                onClick={() => scrollToSection('#services')}
+                onClick={() => scrollToSection('#contact')}
                 className="btn-secondary flex items-center gap-2"
               >
                 <Sparkles className="w-4 h-4" />

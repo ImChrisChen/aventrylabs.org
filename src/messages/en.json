@@ -1,12 +1,11 @@
 {
   "metadata": {
-    "title": "Aventry Labs - Building Exquisite SaaS Products",
-    "description": "Transform ideas into elegant, high-performance solutions that help businesses thrive. We focus on creating exceptional digital experiences.",
-    "keywords": "SaaS, Software Development, Web Applications, Mobile Apps, UI/UX Design, Tech Consulting, DevOps"
+    "title": "ChatMax Tech - Building Exquisite AI & SaaS Products",
+    "description": "ChatMax Tech (Guangzhou ChaMai Technology Co., Ltd.) builds exquisite AI and SaaS products, transforming ideas into elegant, high-performance solutions that help businesses thrive.",
+    "keywords": "ChatMax Tech, AI, SaaS, Software Development, Web Applications, Mobile Apps, UI/UX Design, Tech Consulting, DevOps"
   },
   "nav": {
     "home": "Home",
-    "products": "Products",
     "services": "Services",
     "about": "About",
     "contact": "Contact Us"
@@ -19,28 +18,9 @@
     },
     "subtitle": "Transform ideas into elegant, high-performance solutions that help businesses thrive. We focus on creating exceptional digital experiences.",
     "cta": {
-      "explore": "Explore Our Products",
-      "services": "Discover Our Services"
+      "explore": "Explore Our Services",
+      "services": "Contact Us"
     }
-  },
-  "products": {
-    "sectionTitle": "Our Products",
-    "sectionSubtitle": "Carefully Crafted Solutions",
-    "mandly": {
-      "name": "Mandly",
-      "description": "AI-powered language learning that adapts to your pace and style. Make language learning easy and fun, improving your skills anytime, anywhere."
-    },
-    "httpeep": {
-      "name": "Httpeep",
-      "description": "Powerful HTTP inspection and debugging tool for modern developers. Easily analyze API requests and responses to boost development efficiency."
-    },
-    "webreplayer": {
-      "name": "WebReplayer",
-      "description": "Seamlessly record, replay, and analyze web interactions. Capture user behavior, optimize product experience, and make data-driven decisions."
-    },
-    "comingSoon": "Coming Soon",
-    "visit": "Visit {name}",
-    "stayTuned": "Stay Tuned"
   },
   "services": {
     "sectionTitle": "Our Services",
@@ -75,14 +55,14 @@
     "sectionTitle": "About Us",
     "title": "Passionate About Building",
     "highlight": "Excellent Products",
-    "description1": "At Aventry Labs, we believe great software is the combination of art and science. Our team of developers and designers work tirelessly to create products that are not only functionally perfect but also a joy to use.",
-    "description2": "From Mandly's language learning innovations to Httpeep's developer tools and WebReplayer's user experience analysis, we're always committed to solving real-world problems and making technology serve humanity.",
+    "description1": "At ChatMax Tech, we believe great software is the combination of art and science. Our team of developers and designers work tirelessly to create products that are not only functionally excellent but also a joy to use.",
+    "description2": "We focus on the AI and SaaS space, blending cutting-edge technology with refined product design to help businesses solve real-world problems in smarter ways.",
     "description3": "Our mission is to help individuals and businesses achieve their goals through carefully designed software products, making complex tasks simple and boring processes enjoyable.",
     "cta": "Learn More About Us",
     "stats": {
       "experience": { "value": "10+", "label": "Years Experience" },
       "projects": { "value": "50+", "label": "Projects Done" },
-      "products": { "value": "3", "label": "Core Products" },
+      "products": { "value": "20+", "label": "Happy Clients" },
       "satisfaction": { "value": "100%", "label": "Client Satisfaction" }
     }
   },
@@ -95,10 +75,9 @@
     "copyTooltip": "Copy email address"
   },
   "footer": {
-    "description": "Building exquisite SaaS products, transforming ideas into elegant, high-performance solutions that help businesses thrive.",
+    "description": "Building exquisite AI & SaaS products, transforming ideas into elegant, high-performance solutions that help businesses thrive.",
     "quickLinks": "Quick Links",
-    "ourProducts": "Our Products",
-    "copyright": "© {year} Aventry Labs LLC. All rights reserved.",
+    "copyright": "© {year} ChatMax Tech. All rights reserved.",
     "tagline": "Built with passion for excellence"
   }
 }

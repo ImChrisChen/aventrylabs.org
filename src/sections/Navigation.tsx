@@ -23,7 +23,6 @@ const Navigation = () => {
 
   const navLinks = [
     { name: t('home'), href: '#hero' },
-    { name: t('products'), href: '#products' },
     { name: t('services'), href: '#services' },
     { name: t('about'), href: '#about' },
   ];
@@ -92,7 +91,7 @@ const Navigation = () => {
         <div className="hidden md:flex items-center gap-6">
           <LanguageSwitcher />
           <a
-            href="mailto:info@aventrylabs.org"
+            href="mailto:chenjian@chatmax.ntesmail.com"
             className="px-6 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-white/10 text-white border border-white/20 hover:bg-white/20 backdrop-blur-sm"
             style={{
               transitionTimingFunction: 'var(--ease-spring)',

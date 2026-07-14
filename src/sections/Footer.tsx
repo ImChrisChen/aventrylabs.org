@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useTranslations } from 'next-intl';
-import { Mail, ExternalLink } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import Logo from '../components/Logo';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -12,7 +12,6 @@ gsap.registerPlugin(ScrollTrigger);
 const Footer = () => {
   const t = useTranslations('footer');
   const tNav = useTranslations('nav');
-  const tProducts = useTranslations('products');
   const footerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -42,15 +41,9 @@ const Footer = () => {
 
   const quickLinks = [
     { name: tNav('home'), href: '#hero' },
-    { name: tNav('products'), href: '#products' },
     { name: tNav('services'), href: '#services' },
     { name: tNav('about'), href: '#about' },
-  ];
-
-  const products = [
-    { name: 'Mandly', href: 'https://mandly.app', comingSoon: true },
-    { name: 'Httpeep', href: 'https://httpeep.com', comingSoon: false },
-    { name: 'WebReplayer', href: 'https://webreplayer.com', comingSoon: true },
+    { name: tNav('contact'), href: '#contact' },
   ];
 
   const scrollToSection = (href: string) => {
@@ -69,7 +62,7 @@ const Footer = () => {
         ref={contentRef}
         className="w-full px-6 lg:px-12 xl:px-24"
       >
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8 mb-16">
           {/* Logo & Description */}
           <div className="lg:col-span-2">
             <a
@@ -86,11 +79,11 @@ const Footer = () => {
               {t('description')}
             </p>
             <a
-              href="mailto:info@aventrylabs.org"
+              href="mailto:chenjian@chatmax.ntesmail.com"
               className="animate-item inline-flex items-center gap-2 text-white/60 hover:text-white transition-colors duration-300"
             >
               <Mail className="w-4 h-4" />
-              <span>info@aventrylabs.org</span>
+              <span>chenjian@chatmax.ntesmail.com</span>
             </a>
           </div>
 
@@ -116,37 +109,6 @@ const Footer = () => {
               ))}
             </ul>
           </div>
-
-          {/* Products */}
-          <div>
-            <h4 className="animate-item text-sm font-semibold text-white uppercase tracking-wider mb-6">
-              {t('ourProducts')}
-            </h4>
-            <ul className="space-y-3">
-              {products.map((product) => (
-                <li key={product.name}>
-                  {product.comingSoon ? (
-                    <span className="animate-item inline-flex items-center gap-2 text-white/30">
-                      <span>{product.name}</span>
-                      <span className="text-xs px-2 py-0.5 rounded-full bg-white/10 text-white/50">
-                        {tProducts('comingSoon')}
-                      </span>
-                    </span>
-                  ) : (
-                    <a
-                      href={product.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="animate-item inline-flex items-center gap-1 text-white/50 hover:text-white transition-all duration-300 hover:translate-x-1 group"
-                    >
-                      <span>{product.name}</span>
-                      <ExternalLink className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
-                    </a>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
         {/* Bottom Bar */}
@@ -160,6 +122,25 @@ const Footer = () => {
                 {t('tagline')}
               </span>
             </div>
+          </div>
+
+          {/* ICP 备案标识 */}
+          <div className="animate-item mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-center">
+            <a
+              href="https://beian.miit.gov.cn"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs text-white/40 hover:text-white/70 transition-colors duration-300"
+            >
+              <img
+                src="/national-emblem.png"
+                alt="国徽"
+                width={14}
+                height={14}
+                className="h-3.5 w-3.5 object-contain"
+              />
+              <span>粤ICP备2023086186号</span>
+            </a>
           </div>
         </div>
       </div>
